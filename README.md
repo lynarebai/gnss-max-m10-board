@@ -1,16 +1,14 @@
-# GNSS module board – u-blox MAX-M10, 4-layer PCB
+# GNSS module board: u-blox MAX-M10, 4-layer PCB
 
 <p align="center">
   <img src="images/pcb_3d.png" alt="3D view of the GNSS board" width="650">
 </p>
 
-A small GNSS receiver board designed in Altium Designer for the DTU course *34374 IoT Hardware and PCB Design* (Lecture 9 exercise, April 2026). The board is named **DTU GNSS-M10N v1.0** after the course specification: a u-blox MAX-M10 module powered from USB-C, with a coin-cell backup, a 50 Ω coplanar RF trace to a U.FL connector, and headers for UART and control signals.
+A small GNSS receiver board designed in Altium Designer, as part of a course exercise. It contains a u-blox MAX-M10 module powered from USB-C, with a coin-cell backup, a 50 Ω coplanar RF trace to a U.FL connector, and headers for UART and control signals.
 
 The board was first designed as group work with Julian Würch, then I revised the whole layout in December 2026 (see [Section 5](#5-revision-december-2026)).
 
 ## 1. Specification
-
-The course gave the following product specification:
 
 - **GNSS module:** u-blox MAX-M10N-00B
 - **Power:** 5 V from a USB-C connector or a 2-pin header, regulated to a 3.3 V main rail; a backup rail from an MS621FE coin cell
